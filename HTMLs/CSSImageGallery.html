@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Image Gallery</title>
+    <style>
+        *
+        {
+            padding: 0px;
+            margin: 0px;
+        }
+        .imgGallery
+        {
+            display: grid;
+            grid-template-columns: repeat(3,33vw);
+            grid-row: auto;
+            grid-gap: 10px;
+        }
+        img
+        {
+            width: 33vw;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="imgGallery">
+        <div class="images">
+            <img src="/HTMLs/dog1.jpeg">
+        </div>
+        <div class="images">
+            <img src="/HTMLs/dog2.jpeg">
+        </div>
+        <div class="images">
+            <img src="/HTMLs/dog3.jpeg">
+        </div>
+        <div class="images"><img src="/HTMLs/dog3.jpeg"></div>
+        <div class="images"><img src="/HTMLs/dog3.jpeg"></div>
+        <div class="images"><img src="/HTMLs/dog3.jpeg"></div>
+    </div>
+</body>
+</html>
